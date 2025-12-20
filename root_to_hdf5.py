@@ -17,7 +17,7 @@ def convert_root_to_hdf5(root_file_path, output_h5_path, branches=None):
             'trigE', 'trigM',  # Triggers
             'mcWeight', 'runNumber', 'eventNumber', 'channelNumber',
             'scaleFactor_PILEUP', 'scaleFactor_ELE', 'scaleFactor_MUON',
-            'scaleFactor_LepTRIGGER', 'met_et', 'met_phi'
+            'scaleFactor_LepTRIGGER', 'met_et', 'met_phi', 'SumWeights'
         ]
     
     print(f"Converting {root_file_path} to {output_h5_path}...")
